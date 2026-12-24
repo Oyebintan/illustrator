@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tobi Ade — Graphic Designer</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:auto;width:89%;max-width:1440px;background:#f8f7ef;color:#151511;font:16px Arial,"DejaVu Sans",sans-serif}
+a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer;background:none;border:none;padding:0}
+header,nav,.row,footer,.brand,main{display:flex;align-items:center;justify-content:space-between}
+header{padding:26px 0}nav{gap:36px;font-weight:500}.brand{font-size:26px;font-weight:900;letter-spacing:-1.6px;gap:9px}.brand svg{width:37px}.pill{background:#151511;color:white;border-radius:50px;padding:13px 23px}.pill:hover,.active{background:#151511;color:white}nav a:hover,footer a:hover{color:#fa5021}.pill:hover{background:#f54f20;color:#111}
+main{padding:4vw 0 6vw}h1{white-space:nowrap;font-size:min(13vw,218px);line-height:.96;letter-spacing:-.083em;margin:20px 0 24px -.05em}h1 span{color:#ff5021}
+small,.tag{font:500 13px monospace;letter-spacing:.04em;text-transform:uppercase}.tag:before{content:'';display:inline-block;width:10px;height:10px;background:#64af47;border-radius:100%;margin-right:10px}
+p{font-size:clamp(19px,1.85vw,31px);line-height:1.32;letter-spacing:-.035em;margin:0;max-width:25em}
+#buddy{min-width:0;width:39%;height:min(28vw,455px);margin-right:2%;overflow:visible}#buddy:hover{transform:rotate(5deg)}#buddy{transition:.35s}
+.row{border-top:1px solid;padding:26px 0}h2{font-size:clamp(32px,3.3vw,60px);letter-spacing:-.065em;margin:0}sup{vertical-align:top;font:14px monospace;letter-spacing:0}
+.filters{display:flex;gap:7px}.filters button{border:1px solid #aaa99f;border-radius:22px;padding:9px 17px;font-size:14px}.filters button:hover{border-color:black}
+section{display:grid;grid-template-columns:1fr 1fr;gap:42px 22px;margin-bottom:90px}
+.card{text-align:left}.art{display:grid;place-items:center;position:relative;overflow:hidden;aspect-ratio:1.32;container-type:inline-size;border-radius:12px;isolation:isolate}
+.art:after{content:'';position:absolute;inset:0;background:url(noise.svg);opacity:.16;mix-blend-mode:multiply}
+.card:hover .art>*{scale:1.055}.art>*{transition:scale .45s}
+h3{display:flex;justify-content:space-between;margin:15px 0 6px;font-size:24px;letter-spacing:-1px}h3:after{content:'↗';font-weight:400}.card small{color:#595951}
+.zest{background:radial-gradient(at 60% 0%,#ff7234,#fa4212 58%,#c22204)}
+.can{position:absolute;top:10%;width:37%;height:105%;transform:rotate(16deg);background:linear-gradient(90deg,#917a49,#ffe99c 12%,#fffaca 29%,#ffe89a 60%,#cfaa68 92%,#fff2b3);border-radius:13% 13% 8% 8% / 6%;text-align:center;color:#ed340c;box-shadow:-6cqw 4cqw 6cqw #85150077,inset 0 1cqw 1cqw #764f24}
+.can:before{content:'';display:block;margin:-1% auto 13%;width:91%;height:2.7%;border-radius:35%;background:linear-gradient(90deg,#444,#fff,#888,#eee,#444,#ddd);box-shadow:0 2px 2px #603716}
+.can b{font:bold italic 19cqw Georgia;letter-spacing:-2cqw;display:block;transform:rotate(-14deg) translateX(-1cqw) scaleX(.88);text-shadow:0 .45cqw #922611}
+.can em{font:bold 1.55cqw Arial;letter-spacing:.1em}.can i{display:block;font:36cqw/.98 "DejaVu Sans"}
+.forma{background:linear-gradient(120deg,#b299ed,#dccfff)}.forma img{position:absolute;width:79%;transform:rotate(30deg)}.forma b{color:white;font-size:15cqw;letter-spacing:-1.2cqw;z-index:1}.forma sup{font:4cqw Arial}
+.print{background:#183dd4;color:#fff}.print b{font:bold 23cqw/.74 Arial;letter-spacing:-2cqw;transform:rotate(-13deg);text-shadow:0 1cqw #183dd4,0 2cqw #abed65,0 4cqw #abed65,0 6cqw #abed65}
+.bloom{background:#ffc5d8;color:#70202a}.bloom b{font:italic 20cqw Georgia;letter-spacing:-2cqw}.bloom span{display:block;text-align:center;font:29cqw/.74 "DejaVu Sans"}
+footer{padding:48px 0;border-top:1px solid;flex-wrap:wrap;gap:20px}
+dialog{background:#f8f7ef;border:none;border-radius:18px;width:min(94%,620px);padding:24px;color:inherit}dialog::backdrop{background:#1119}dialog button{float:right;font-size:28px}dialog p{font-size:20px;margin:14px 0}dialog .art{margin-top:22px}dialog a{text-decoration:underline}
+@media(max-width:760px){header{padding:18px 0}.brand{font-size:20px}.brand svg{width:28px}nav{gap:15px;font-size:14px}.pill{padding:10px 14px}nav a:first-child{display:none}main,.row{flex-direction:column;align-items:start}main{padding:46px 0 26px}h1{font-size:20vw;margin:16px 0}#buddy{height:50vw;width:66%;align-self:center;margin:18px 0 0}.row{gap:18px;padding:20px 0}.filters button{padding:8px 12px;font-size:13px}section{grid-template-columns:1fr;gap:30px}small,.tag{font-size:11px}}
+</style>
+<header><a class="brand" href="#"><svg viewBox="-20 -20 40 40" id="mark"></svg>Tobi Ade</a><nav><a href="#work">Work</a><button onclick="showInfo()">About</button><a class="pill" href="#contact">Let’s talk &nbsp;↗</a></nav></header>
+<main><div><div class="tag">Available for work</div><h1>Tobi Ade<span>.</span></h1><p>Independent graphic designer based in Lagos.<br>I make brands, packaging and playful visuals.</p></div>
+<svg id="buddy" viewBox="0 0 420 340" role="img" aria-label="Smiling orange star flashing a peace sign">
+<g stroke="#151511" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="5">
+<path d="M228 211 Q323 316 349 181" stroke-width="15"/>
+<g transform="rotate(-12 164 174)"><path id="star" fill="#ff5522" stroke="none"/>
+<g fill="#151511"><ellipse cx="131" cy="149" rx="10" ry="28"/><ellipse cx="187" cy="149" rx="10" ry="28"/></g>
+<path d="M103 199 C122 250 197 256 222 194 M94 204l16 -11 M214 189l17 9" stroke-width="7"/></g>
+<g fill="#f8f7ef" stroke-width="4">
+<path d="M328 187 Q292 139 325 124 C311 74 299 42 316 38 Q334 31 348 110 C360 56 373 24 389 33 Q406 40 373 124 Q402 158 364 192Z"/>
+<path d="M325 126 C302 124 300 155 321 166 Q344 173 333 148 C349 167 363 142 338 121 Q326 113 320 126"/>
+<path d="M369 127 C336 101 322 131 348 138 L358 143 Q339 151 347 169"/>
+<rect x="319" y="181" width="54" height="17" rx="9" transform="rotate(8 346 190)"/></g>
+<path d="M269 49l15 -19 M280 63l16 -5 M384 208l15 13 M376 218l5 13 M37 275l-17 12 M49 288l-8 18"/>
+</g></svg></main>
+<div class="row" id="work"><h2>Selected work <sup>(04)</sup></h2><div class="filters"><button class="active">All</button><button>Branding</button><button>Packaging</button><button>Print</button></div></div>
+<section></section>
+<footer id="contact"><h2>Let’s work together.</h2><a href="mailto:hello@tobiade.example">hello@tobiade.example ↗</a><a href="#">Back to top ↑</a></footer>
+<dialog><button aria-label="Close" onclick="this.parentNode.close()">×</button><article></article></dialog>
+<script>
+const $=s=>document.querySelector(s)
+for(let i=0;i<6;i++)$('#mark').innerHTML+='<rect fill="#151511" x="-3.5" y="-19" width="7" height="38" transform="rotate('+30*i+')"/>'
+let points=[]
+for(let i=0;i<28;i++){
+ const r=i%2?115:163+6*Math.sin(i*12),a=i*Math.PI/14
+ points.push([165+r*Math.cos(a),175+r*Math.sin(a)])
+}
+$('#star').setAttribute('d','M'+points.join(' L')+'Z')
+const projects=[
+['Zest!','Packaging','zest','<div class="can"><em>SPARKLING CITRUS</em><b>Zest!</b><em>BLOOD ORANGE</em><i>✹</i></div>','A citrus soda with a slanted wordmark and a sunburst that wraps around the can. The cream label ties the fruit flavours together.'],
+['Forma','Branding','forma','<img src="form.png" alt=""><b>Forma<sup>®</sup></b>','A visual identity for a furniture studio. A continuous chrome loop echoes the bends in its tubular steel chairs.'],
+['Off Beat','Print','print','<b>OFF<br>BEAT</b>','A two-colour poster for a live music night. Each line of type leaves a trail like a delayed drum hit.'],
+['Bloom','Branding','bloom','<b><span>✿</span>Bloom</b>','A flower shop identity pairing a chunky blossom with a delicate italic wordmark for wrapping paper and shop signage.']]
+const modal=$('dialog')
+function showInfo(title='About me',copy='I’m Tobi, a graphic designer in Lagos. I work with founders and creative teams to turn early ideas into identities, packaging and posters. My favourite place to start is a pencil sketch.',art=''){
+ $('article').innerHTML='<h2>'+title+'</h2>'+art+'<p>'+copy+'</p><a href="mailto:hello@tobiade.example">Email me ↗</a>'
+ modal.showModal()
+}
+modal.onclick=e=>{if(e.target===modal)modal.close()}
+projects.forEach(([name,type,style,visual,copy])=>{
+ const card=document.createElement('button'),art='<div class="art '+style+'">'+visual+'</div>'
+ card.className='card';card.dataset.type=type
+ card.innerHTML=art+'<h3>'+name+'</h3><small>'+type+'</small>'
+ card.onclick=()=>showInfo(name,copy,art)
+ $('section').append(card)
+})
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+ $('.active').classList.remove('active');b.classList.add('active')
+ document.querySelectorAll('.card').forEach(c=>c.hidden=b.textContent!='All'&&c.dataset.type!=b.textContent)
+ $('.row sup').textContent='(0'+document.querySelectorAll('.card:not([hidden])').length+')'
+})
+</script></html>
